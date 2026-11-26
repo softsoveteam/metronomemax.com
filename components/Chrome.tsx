@@ -4,7 +4,7 @@ import { SITE } from "@/lib/site";
 export function Header() {
   return (
     <header className="site"><div className="wrap">
-      <Link href="/" className="logo">Metronome<b>Lab</b></Link>
+      <Link href="/" className="logo">Metronome<b>Max</b></Link>
       <nav className="main" aria-label="Main">
         <Link href="/">Metronome</Link>
         <Link href="/tap-tempo">Tap Tempo</Link>

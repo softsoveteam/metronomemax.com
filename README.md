@@ -1,4 +1,4 @@
-# MetronomeLab.com
+# MetronomeMax.com
 
 Next.js (App Router) online metronome targeting the "metronome" keyword.
 

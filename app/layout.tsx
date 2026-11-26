@@ -7,7 +7,7 @@ export const viewport: Viewport = { themeColor: "#0b1020", width: "device-width"
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
-  title: { default: SITE.title, template: "%s | MetronomeLab" },
+  title: { default: SITE.title, template: "%s | MetronomeMax" },
   description: SITE.description,
   applicationName: SITE.name,
   alternates: { canonical: "/" },

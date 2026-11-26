@@ -15,7 +15,7 @@ export default function Home() {
       <section className="content">
         <h2>What is a metronome?</h2>
         <p>A metronome is a device that keeps a steady pulse so you can practice rhythm and tempo. It clicks at a set number of beats per minute (BPM). Drummers, guitarists, pianists, singers and producers use one to build timing, learn new pieces slowly and bring them up to speed.</p>
-        <p>MetronomeLab is a modern online metronome. It uses the Web Audio clock for tight timing, so the click stays even on phones, tablets and laptops.</p>
+        <p>MetronomeMax is a modern online metronome. It uses the Web Audio clock for tight timing, so the click stays even on phones, tablets and laptops.</p>
 
         <h2>How to use this online metronome</h2>
         <ol>
@@ -69,7 +69,7 @@ export default function Home() {
         <FaqBlock items={FAQ} />
       </section>
 
-      <JsonLd data={{ "@context": "https://schema.org", "@type": "WebApplication", name: "MetronomeLab Online Metronome",
+      <JsonLd data={{ "@context": "https://schema.org", "@type": "WebApplication", name: "MetronomeMax Online Metronome",
         url: SITE.url, applicationCategory: "MusicApplication", operatingSystem: "Any (web browser)",
         description: SITE.description, offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
         featureList: ["Adjustable BPM 20-300", "Time signatures", "Subdivisions", "Tap tempo", "Accent beat"] }} />

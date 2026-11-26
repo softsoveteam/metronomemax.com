@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
 import { Crumbs } from "@/components/Chrome";
-export const metadata: Metadata = { title: "Terms of Use", description: "Terms of use for the MetronomeLab website and tools.", alternates: { canonical: "/terms" } };
+export const metadata: Metadata = { title: "Terms of Use", description: "Terms of use for the MetronomeMax website and tools.", alternates: { canonical: "/terms" } };
 export default function Page() {
   return (
     <div className="wrap">
       <Crumbs items={[{ name: "Metronome", href: "/" }, { name: "Terms of Use", href: "/terms" }]} />
       <section className="content"><h1>Terms of Use</h1>
-<p>MetronomeLab is provided as is, free of charge, without warranty. Use it at your own risk. We may change or remove features at any time.</p>
+<p>MetronomeMax is provided as is, free of charge, without warranty. Use it at your own risk. We may change or remove features at any time.</p>
       </section>
     </div>
   );

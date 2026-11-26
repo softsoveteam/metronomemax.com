@@ -5,7 +5,7 @@ export function GET() {
 
 > ${SITE.description}
 
-MetronomeLab is a free browser-based metronome. It uses the Web Audio API for accurate timing and requires no sign-up.
+MetronomeMax is a free browser-based metronome. It uses the Web Audio API for accurate timing and requires no sign-up.
 
 ## Main pages
 - [Online Metronome](${SITE.url}/): the main metronome tool, BPM 20-300, time signatures, subdivisions, accents
