@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import Metronome from "@/components/Metronome";
+import { pageMeta } from "@/lib/meta";
 import { Crumbs, FaqBlock } from "@/components/Chrome";
 import { markingFor } from "@/lib/site";
 import { BPM_PAGES, PAGE_BPMS } from "@/lib/bpm";
@@ -15,11 +16,11 @@ export async function generateMetadata({ params }: { params: Promise<{ bpm: stri
   const n = parse((await params).bpm);
   if (!n) return {};
   const m = markingFor(n);
-  return {
-    title: `${n} BPM Metronome - Free Online Click at ${n} Beats Per Minute (${m.name})`,
+  return pageMeta({
+    title: `${n} BPM Metronome - Free Online Click (${m.name})`,
     description: `Free ${n} BPM metronome: ${BPM_PAGES[n].feel}. Typical for ${BPM_PAGES[n].styles}. Start the click instantly in your browser, no sign-up.`,
-    alternates: { canonical: `/metronome/${n}` },
-  };
+    path: `/metronome/${n}`,
+  });
 }
 
 export default async function Page({ params }: { params: Promise<{ bpm: string }> }) {

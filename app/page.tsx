@@ -5,6 +5,14 @@ import { PAGE_BPMS } from "@/lib/bpm";
 import { GUIDES } from "@/lib/guides";
 import { FAQ, SITE, TEMPO_MARKINGS } from "@/lib/site";
 
+import { pageMeta } from "@/lib/meta";
+
+export const metadata = pageMeta({
+  title: "Metronome Online - Free Metronome, Tap Tempo | MetronomeMax",
+  description: "Free online metronome with BPM 20-300, tap tempo, time signatures, subdivisions and accents. Accurate Web Audio timing, works on phone and desktop, no sign-up.",
+  path: "/",
+});
+
 export default function Home() {
   return (
     <div className="wrap">

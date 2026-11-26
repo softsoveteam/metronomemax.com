@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import Metronome from "@/components/Metronome";
+import { pageMeta } from "@/lib/meta";
 import { Crumbs, FaqBlock, JsonLd } from "@/components/Chrome";
 import { GUIDES } from "@/lib/guides";
 import { SITE } from "@/lib/site";
@@ -13,7 +14,7 @@ const find = (s: string) => GUIDES.find((g) => g.slug === s);
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const g = find((await params).slug);
   if (!g) return {};
-  return { title: g.title, description: g.desc, alternates: { canonical: `/${g.slug}` } };
+  return pageMeta({ title: g.title, description: g.desc, path: `/${g.slug}` });
 }
 
 export default async function Page({ params }: { params: Promise<{ slug: string }> }) {

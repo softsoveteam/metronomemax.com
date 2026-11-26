@@ -1,7 +1,7 @@
 export type Guide = { slug: string; title: string; h1: string; desc: string; intro: string; sections: { h: string; p: string[] }[]; faq: { q: string; a: string }[] };
 export const GUIDES: Guide[] = [
   {
-    slug: "how-to-use-a-metronome", title: "How to Use a Metronome: Beginner's Guide to Practice", h1: "How to Use a Metronome",
+    slug: "how-to-use-a-metronome", title: "How to Use a Metronome: Beginner Guide and Practice Routine", h1: "How to Use a Metronome",
     desc: "Learn how to use a metronome step by step: set the BPM, pick a time signature, start slow and build speed. Includes practice routines and common mistakes.",
     intro: "A metronome gives you a steady beat to play against. Used well, it fixes rushing and dragging and makes new music easier to learn. Here is a simple way to start.",
     sections: [
@@ -12,7 +12,7 @@ export const GUIDES: Guide[] = [
     faq: [{ q: "What BPM should a beginner start at?", a: "Start between 60 and 80 BPM, or slower if you cannot play the passage cleanly." }, { q: "How long should I practice with a metronome?", a: "Ten to fifteen minutes per passage is enough. Focus on accuracy, then speed." }],
   },
   {
-    slug: "what-is-bpm", title: "What Is BPM? Beats Per Minute Explained", h1: "What Is BPM?",
+    slug: "what-is-bpm", title: "What Is BPM? Beats Per Minute Explained Simply", h1: "What Is BPM?",
     desc: "BPM means beats per minute, the standard measure of musical tempo. Learn how BPM works, common BPM ranges by genre and how to find a song's BPM.",
     intro: "BPM stands for beats per minute. It counts how many beats occur in sixty seconds, so 60 BPM is one beat per second and 120 BPM is two beats per second.",
     sections: [
@@ -23,7 +23,7 @@ export const GUIDES: Guide[] = [
     faq: [{ q: "What does 120 BPM mean?", a: "It means 120 beats every minute, or one beat every half second." }, { q: "Is BPM the same as tempo?", a: "BPM is the way tempo is measured. Tempo is the speed of the music, BPM is the number." }],
   },
   {
-    slug: "metronome-for-guitar", title: "Metronome for Guitar: Practice Routines and Best BPM", h1: "Metronome for Guitar",
+    slug: "metronome-for-guitar", title: "Metronome for Guitar: Best BPM and Practice Routine", h1: "Metronome for Guitar",
     desc: "Use an online metronome for guitar practice: strumming, scales, chord changes and picking speed. Includes BPM targets and a simple weekly routine.",
     intro: "Guitar timing improves fastest when you practice with a click. This guide shows where to start and how to build speed on scales, chords and riffs.",
     sections: [
@@ -35,7 +35,7 @@ export const GUIDES: Guide[] = [
     faq: [{ q: "What BPM should I practice guitar at?", a: "Start at a speed where every note is clean, commonly 60 to 80 BPM, and increase gradually." }, { q: "Should I practice with a metronome every day?", a: "Using it for part of each session is enough. Pair it with playing along to songs." }],
   },
   {
-    slug: "metronome-for-drums", title: "Metronome for Drums: Practice Tips, Rudiments and BPM Goals", h1: "Metronome for Drums",
+    slug: "metronome-for-drums", title: "Metronome for Drums: Practice Tips and BPM Goals", h1: "Metronome for Drums",
     desc: "Drummer's guide to metronome practice: rudiments, grooves, fills and tempo goals. Use subdivisions and accents to build rock-solid time.",
     intro: "Time is a drummer's main job. Practicing with a metronome trains your internal clock so you hold steady with a band or a click track.",
     sections: [
@@ -47,7 +47,7 @@ export const GUIDES: Guide[] = [
     faq: [{ q: "What is a good BPM for drum practice?", a: "Start around 60 to 80 BPM for new patterns and build up. Many players practice grooves between 80 and 120 BPM." }],
   },
   {
-    slug: "metronome-for-piano", title: "Metronome for Piano: How to Practice Scales and Pieces", h1: "Metronome for Piano",
+    slug: "metronome-for-piano", title: "Metronome for Piano: Practice Scales and Pieces", h1: "Metronome for Piano",
     desc: "How pianists use a metronome: hands separate, scales, difficult passages and tempo markings. Simple routines with BPM targets.",
     intro: "A metronome helps pianists keep an even pulse and avoid speeding up in easy parts and slowing down in hard ones.",
     sections: [

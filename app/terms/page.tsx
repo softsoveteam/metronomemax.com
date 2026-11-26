@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/meta";
 import { Crumbs } from "@/components/Chrome";
-export const metadata: Metadata = { title: "Terms of Use", description: "Terms of use for the MetronomeMax website and tools.", alternates: { canonical: "/terms" } };
+export const metadata: Metadata = pageMeta({ title: "Terms of Use", description: "Terms of use for the MetronomeMax website and tools.", path: "/terms" });
 export default function Page() {
   return (
     <div className="wrap">
