@@ -23,8 +23,6 @@ export function markingFor(bpm: number) {
   return TEMPO_MARKINGS.find((m) => bpm >= m.min && bpm < m.max) ?? TEMPO_MARKINGS[TEMPO_MARKINGS.length - 1];
 }
 
-export const COMMON_BPMS = [40, 50, 60, 70, 80, 90, 100, 110, 120, 130, 140, 150, 160, 170, 180, 200];
-export const ALL_BPMS = Array.from({ length: 261 }, (_, i) => i + 40); // 40..300
 
 export const FAQ = [
   { q: "What is an online metronome?", a: "An online metronome is a browser-based tool that plays a steady click at a tempo you choose, measured in beats per minute (BPM). It helps musicians practice timing, build speed and stay in time without installing an app." },

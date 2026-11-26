@@ -1,7 +1,9 @@
 import Link from "next/link";
 import Metronome from "@/components/Metronome";
 import { FaqBlock, JsonLd } from "@/components/Chrome";
-import { COMMON_BPMS, FAQ, SITE, TEMPO_MARKINGS } from "@/lib/site";
+import { PAGE_BPMS } from "@/lib/bpm";
+import { GUIDES } from "@/lib/guides";
+import { FAQ, SITE, TEMPO_MARKINGS } from "@/lib/site";
 
 export default function Home() {
   return (
@@ -63,8 +65,11 @@ export default function Home() {
 
         <h2>Popular metronome speeds</h2>
         <div className="bpmlinks">
-          {COMMON_BPMS.map((b) => (<Link key={b} href={`/metronome/${b}`}>{b} BPM</Link>))}
+          {PAGE_BPMS.map((b) => (<Link key={b} href={`/metronome/${b}`}>{b} BPM</Link>))}
         </div>
+
+        <h2>Metronome guides</h2>
+        <div className="bpmlinks">{GUIDES.map((g) => (<Link key={g.slug} href={`/${g.slug}`}>{g.h1}</Link>))}</div>
 
         <FaqBlock items={FAQ} />
       </section>

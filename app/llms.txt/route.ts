@@ -1,6 +1,10 @@
-import { SITE, ALL_BPMS } from "@/lib/site";
+import { SITE } from "@/lib/site";
+import { PAGE_BPMS } from "@/lib/bpm";
+import { GUIDES } from "@/lib/guides";
 export const revalidate = 86400;
 export function GET() {
+  const guides = GUIDES.map((g) => `- [${g.h1}](${SITE.url}/${g.slug}): ${g.desc}`).join("\n");
+  const bpms = PAGE_BPMS.map((b) => `- [${b} BPM metronome](${SITE.url}/metronome/${b})`).join("\n");
   const body = `# ${SITE.name}
 
 > ${SITE.description}
@@ -8,12 +12,15 @@ export function GET() {
 MetronomeMax is a free browser-based metronome. It uses the Web Audio API for accurate timing and requires no sign-up.
 
 ## Main pages
-- [Online Metronome](${SITE.url}/): the main metronome tool, BPM 20-300, time signatures, subdivisions, accents
+- [Online Metronome](${SITE.url}/): the main tool, BPM 20-300, time signatures, subdivisions, accents
 - [Tap Tempo](${SITE.url}/tap-tempo): find the BPM of a song by tapping
 - [Tempo Markings Chart](${SITE.url}/tempo-markings): Italian tempo terms mapped to BPM
 
+## Guides
+${guides}
+
 ## BPM pages
-- [${ALL_BPMS[0]} to ${ALL_BPMS[ALL_BPMS.length - 1]} BPM metronome pages](${SITE.url}/metronome/120): one page per BPM, e.g. /metronome/120
+${bpms}
 
 ## Optional
 - [About](${SITE.url}/about)
